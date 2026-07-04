@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nizwa Hospital | Respiratory Care Poster Library</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav class="topbar">
+      <div class="identity">
+        <div class="logo">NH</div>
+        <div>
+          <strong>NIZWA HOSPITAL</strong>
+          <span>Respiratory Care Department</span>
+        </div>
+      </div>
+      <a href="#library" class="nav-btn">View Library</a>
+    </nav>
+
+    <section class="hero-content">
+      <p class="eyebrow">Clinical Education Platform</p>
+      <h1>Respiratory Care Educational Poster Library</h1>
+      <p class="subtitle">A professional digital library for clinical posters, protocols, guidelines, and patient education materials.</p>
+
+      <div class="hero-stats">
+        <div><strong id="totalPostersHero">40</strong><span>Posters</span></div>
+        <div><strong>1</strong><span>Digital Link</span></div>
+        <div><strong>24/7</strong><span>Access</span></div>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section id="library" class="library-section">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow dark">Digital Library</p>
+          <h2>Poster Collection</h2>
+        </div>
+        <div class="search-box">
+          <span>🔍</span>
+          <input id="searchInput" type="search" placeholder="Search by title, keyword, or category..." />
+        </div>
+      </div>
+
+      <div class="controls">
+        <button class="sort-btn active" data-sort="default">Default</button>
+        <button class="sort-btn" data-sort="az">A–Z</button>
+        <button class="sort-btn" data-sort="newest">Newest</button>
+        <span class="count"><span id="posterCount">40</span> posters shown</span>
+      </div>
+
+      <div id="posterGrid" class="poster-grid"></div>
+      <div id="emptyState" class="empty-state" hidden>No posters found.</div>
+    </section>
+  </main>
+
+  <button id="backToTop" class="back-to-top" title="Back to top">↑</button>
+
+  <footer class="footer">
+    <div>
+      <strong>NIZWA HOSPITAL</strong>
+      <span>Respiratory Care Department</span>
+    </div>
+    <div>
+      <strong>Educational Use Only</strong>
+      <span>For healthcare professionals</span>
+    </div>
+    <div>
+      <strong>Last Updated</strong>
+      <span>June 2026</span>
+    </div>
+  </footer>
+
+  <script src="posters.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
